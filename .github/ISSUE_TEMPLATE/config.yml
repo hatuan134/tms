@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Xem danh sách yêu cầu và traceability
+    url: https://github.com/hatuan134/tms/blob/main/docs/traceability.md
+    about: Ma trận NEED-FEAT-UC-SUPL
+  - name: Hướng dẫn bài thực hành TMS
+    url: https://github.com/hatuan134/tms/blob/main/README.md
+    about: Hướng dẫn GitHub Issues và Jira
